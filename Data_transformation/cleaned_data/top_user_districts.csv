@@ -1,0 +1,341 @@
+year,quarter,district,registered_user_count
+2018,1,bengaluru urban district,2169190
+2018,1,pune district,1345147
+2018,1,jaipur district,848946
+2018,1,rangareddy district,818216
+2018,1,medchal malkajgiri district,717914
+2018,1,mumbai suburban district,716230
+2018,1,thane district,650285
+2018,1,ahmedabad district,597372
+2018,1,gurugram district,542519
+2018,1,gautambuddha nagar district,530855
+2018,2,bengaluru urban district,2834980
+2018,2,pune district,1755120
+2018,2,jaipur district,1117869
+2018,2,rangareddy district,1027727
+2018,2,mumbai suburban district,946655
+2018,2,medchal malkajgiri district,904922
+2018,2,thane district,878743
+2018,2,ahmedabad district,783111
+2018,2,gurugram district,704695
+2018,2,gautambuddha nagar district,690276
+2018,3,bengaluru urban district,3471675
+2018,3,pune district,2159958
+2018,3,jaipur district,1360229
+2018,3,rangareddy district,1217079
+2018,3,mumbai suburban district,1196144
+2018,3,thane district,1120359
+2018,3,medchal malkajgiri district,1075877
+2018,3,ahmedabad district,954801
+2018,3,gurugram district,859195
+2018,3,gautambuddha nagar district,845644
+2018,4,bengaluru urban district,4468754
+2018,4,pune district,2726422
+2018,4,jaipur district,1650949
+2018,4,mumbai suburban district,1552550
+2018,4,rangareddy district,1516930
+2018,4,thane district,1492841
+2018,4,medchal malkajgiri district,1363058
+2018,4,ahmedabad district,1250091
+2018,4,chennai district,1126379
+2018,4,gautambuddha nagar district,1092872
+2019,1,bengaluru urban district,5370853
+2019,1,pune district,3303140
+2019,1,jaipur district,1966244
+2019,1,mumbai suburban district,1874677
+2019,1,thane district,1855651
+2019,1,rangareddy district,1810399
+2019,1,medchal malkajgiri district,1638960
+2019,1,ahmedabad district,1496316
+2019,1,chennai district,1357081
+2019,1,gautambuddha nagar district,1308571
+2019,2,bengaluru urban district,6092620
+2019,2,pune district,3807419
+2019,2,jaipur district,2194718
+2019,2,thane district,2141979
+2019,2,mumbai suburban district,2130269
+2019,2,rangareddy district,2022787
+2019,2,medchal malkajgiri district,1832796
+2019,2,ahmedabad district,1711640
+2019,2,chennai district,1582314
+2019,2,gautambuddha nagar district,1469732
+2019,3,bengaluru urban district,6811223
+2019,3,pune district,4329920
+2019,3,thane district,2425688
+2019,3,jaipur district,2424264
+2019,3,mumbai suburban district,2389036
+2019,3,rangareddy district,2232180
+2019,3,medchal malkajgiri district,2017129
+2019,3,ahmedabad district,1914591
+2019,3,chennai district,1778623
+2019,3,hyderabad district,1642185
+2019,4,bengaluru urban district,7475332
+2019,4,pune district,4776727
+2019,4,thane district,2672186
+2019,4,jaipur district,2644214
+2019,4,mumbai suburban district,2612475
+2019,4,rangareddy district,2440354
+2019,4,medchal malkajgiri district,2199806
+2019,4,ahmedabad district,2091195
+2019,4,chennai district,1987501
+2019,4,hyderabad district,1820610
+2020,1,bengaluru urban district,8046026
+2020,1,pune district,5193216
+2020,1,thane district,2913418
+2020,1,jaipur district,2859943
+2020,1,mumbai suburban district,2823652
+2020,1,rangareddy district,2628567
+2020,1,medchal malkajgiri district,2364798
+2020,1,ahmedabad district,2269110
+2020,1,chennai district,2192212
+2020,1,hyderabad district,1986009
+2020,2,bengaluru urban district,8534281
+2020,2,pune district,5570928
+2020,2,thane district,3173737
+2020,2,jaipur district,3073981
+2020,2,mumbai suburban district,3042691
+2020,2,rangareddy district,2797772
+2020,2,medchal malkajgiri district,2516677
+2020,2,ahmedabad district,2480690
+2020,2,chennai district,2355896
+2020,2,hyderabad district,2131950
+2020,3,bengaluru urban district,9146963
+2020,3,pune district,6007999
+2020,3,thane district,3439414
+2020,3,jaipur district,3318837
+2020,3,mumbai suburban district,3280632
+2020,3,rangareddy district,3006078
+2020,3,medchal malkajgiri district,2703628
+2020,3,ahmedabad district,2685067
+2020,3,chennai district,2574280
+2020,3,hyderabad district,2318660
+2020,4,bengaluru urban district,9838692
+2020,4,pune district,6523033
+2020,4,thane district,3747496
+2020,4,mumbai suburban district,3564425
+2020,4,jaipur district,3550651
+2020,4,rangareddy district,3242740
+2020,4,medchal malkajgiri district,2915180
+2020,4,ahmedabad district,2894223
+2020,4,chennai district,2842321
+2020,4,hyderabad district,2539610
+2021,1,bengaluru urban district,10473985
+2021,1,pune district,6983609
+2021,1,thane district,4000919
+2021,1,mumbai suburban district,3798699
+2021,1,jaipur district,3789727
+2021,1,rangareddy district,3470662
+2021,1,medchal malkajgiri district,3113089
+2021,1,ahmedabad district,3087609
+2021,1,chennai district,3054923
+2021,1,hyderabad district,2735362
+2021,2,bengaluru urban district,11053431
+2021,2,pune district,7404846
+2021,2,thane district,4230440
+2021,2,jaipur district,4016301
+2021,2,mumbai suburban district,4004148
+2021,2,rangareddy district,3682243
+2021,2,medchal malkajgiri district,3296290
+2021,2,ahmedabad district,3268996
+2021,2,chennai district,3241190
+2021,2,hyderabad district,2912468
+2021,3,bengaluru urban district,11710080
+2021,3,pune district,7876385
+2021,3,thane district,4481604
+2021,3,jaipur district,4273475
+2021,3,mumbai suburban district,4229372
+2021,3,rangareddy district,3912007
+2021,3,medchal malkajgiri district,3491566
+2021,3,ahmedabad district,3472611
+2021,3,chennai district,3435969
+2021,3,hyderabad district,3104960
+2021,4,bengaluru urban district,12355791
+2021,4,pune district,8349587
+2021,4,thane district,4734078
+2021,4,jaipur district,4514104
+2021,4,mumbai suburban district,4454505
+2021,4,rangareddy district,4139831
+2021,4,medchal malkajgiri district,3683839
+2021,4,ahmedabad district,3673348
+2021,4,chennai district,3629484
+2021,4,hyderabad district,3298642
+2022,1,bengaluru urban district,12952500
+2022,1,pune district,8790122
+2022,1,thane district,4972862
+2022,1,jaipur district,4747443
+2022,1,mumbai suburban district,4669255
+2022,1,rangareddy district,4352797
+2022,1,ahmedabad district,3864413
+2022,1,medchal malkajgiri district,3863220
+2022,1,chennai district,3809192
+2022,1,hyderabad district,3479230
+2022,2,bengaluru urban district,13518361
+2022,2,pune district,9192683
+2022,2,thane district,5189060
+2022,2,jaipur district,4955477
+2022,2,mumbai suburban district,4865037
+2022,2,rangareddy district,4548064
+2022,2,ahmedabad district,4045419
+2022,2,medchal malkajgiri district,4028724
+2022,2,chennai district,3973082
+2022,2,hyderabad district,3642652
+2022,3,bengaluru urban district,14082692
+2022,3,pune district,9602960
+2022,3,thane district,5411111
+2022,3,jaipur district,5175033
+2022,3,mumbai suburban district,5064320
+2022,3,rangareddy district,4748802
+2022,3,ahmedabad district,4236390
+2022,3,medchal malkajgiri district,4195744
+2022,3,chennai district,4139701
+2022,3,hyderabad district,3811488
+2022,4,bengaluru urban district,14614995
+2022,4,pune district,9999733
+2022,4,thane district,5623538
+2022,4,jaipur district,5382340
+2022,4,mumbai suburban district,5254945
+2022,4,rangareddy district,4944034
+2022,4,ahmedabad district,4417732
+2022,4,medchal malkajgiri district,4360779
+2022,4,chennai district,4298701
+2022,4,hyderabad district,3979193
+2023,1,bengaluru urban district,15084713
+2023,1,pune district,10350238
+2023,1,thane district,5817274
+2023,1,jaipur district,5570377
+2023,1,mumbai suburban district,5428540
+2023,1,rangareddy district,5112240
+2023,1,ahmedabad district,4583020
+2023,1,medchal malkajgiri district,4502626
+2023,1,chennai district,4440474
+2023,1,hyderabad district,4124009
+2023,2,bengaluru urban district,15532383
+2023,2,pune district,10673555
+2023,2,thane district,5993583
+2023,2,jaipur district,5755162
+2023,2,mumbai suburban district,5585580
+2023,2,rangareddy district,5267050
+2023,2,ahmedabad district,4738948
+2023,2,medchal malkajgiri district,4634087
+2023,2,chennai district,4570091
+2023,2,hyderabad district,4253967
+2023,3,bengaluru urban district,15982795
+2023,3,pune district,10987432
+2023,3,thane district,6166921
+2023,3,jaipur district,5948541
+2023,3,mumbai suburban district,5740528
+2023,3,rangareddy district,5418188
+2023,3,ahmedabad district,4898285
+2023,3,medchal malkajgiri district,4760220
+2023,3,chennai district,4705391
+2023,3,hyderabad district,4385052
+2023,4,bengaluru urban district,16358871
+2023,4,pune district,11285939
+2023,4,thane district,6344411
+2023,4,jaipur district,6118795
+2023,4,mumbai suburban district,5897672
+2023,4,rangareddy district,5559253
+2023,4,ahmedabad district,5053856
+2023,4,medchal malkajgiri district,4879740
+2023,4,chennai district,4830246
+2023,4,hyderabad district,4515112
+2024,1,bengaluru urban district,16755751
+2024,1,pune district,11602425
+2024,1,thane district,6534387
+2024,1,jaipur district,6318218
+2024,1,mumbai suburban district,6068912
+2024,1,rangareddy district,5717541
+2024,1,ahmedabad district,5228753
+2024,1,medchal malkajgiri district,5009012
+2024,1,chennai district,4963643
+2024,1,hyderabad district,4657324
+2024,2,bengaluru urban district,17160972
+2024,2,pune district,11919857
+2024,2,thane district,6720297
+2024,2,jaipur district,6517663
+2024,2,mumbai suburban district,6239872
+2024,2,rangareddy district,5871254
+2024,2,ahmedabad district,5403727
+2024,2,medchal malkajgiri district,5134918
+2024,2,chennai district,5100439
+2024,2,north twenty four parganas district,4784650
+2024,3,bengaluru urban district,17564444
+2024,3,pune district,12328555
+2024,3,thane district,6945804
+2024,3,jaipur district,6714000
+2024,3,mumbai suburban district,6425984
+2024,3,rangareddy district,6025428
+2024,3,ahmedabad district,5576159
+2024,3,medchal malkajgiri district,5262276
+2024,3,chennai district,5237454
+2024,3,north twenty four parganas district,4968699
+2024,4,bengaluru urban district,18033329
+2024,4,pune district,12715486
+2024,4,thane district,7162111
+2024,4,jaipur district,6907119
+2024,4,mumbai suburban district,6609887
+2024,4,rangareddy district,6201235
+2024,4,ahmedabad district,5741315
+2024,4,medchal malkajgiri district,5410752
+2024,4,chennai district,5374242
+2024,4,north twenty four parganas district,5144652
+2025,1,bengaluru urban district,18464082
+2025,1,pune district,13056149
+2025,1,thane district,7352716
+2025,1,jaipur district,7093611
+2025,1,mumbai suburban district,6778820
+2025,1,rangareddy district,6364576
+2025,1,ahmedabad district,5900612
+2025,1,medchal malkajgiri district,5547430
+2025,1,chennai district,5506198
+2025,1,north twenty four parganas district,5312986
+2025,2,bengaluru urban district,18909617
+2025,2,pune district,13390379
+2025,2,thane district,7535837
+2025,2,jaipur district,7281546
+2025,2,mumbai suburban district,6941298
+2025,2,rangareddy district,6529173
+2025,2,ahmedabad district,6056231
+2025,2,medchal malkajgiri district,5686450
+2025,2,chennai district,5636078
+2025,2,north twenty four parganas district,5473453
+2025,3,bengaluru urban district,19319519
+2025,3,pune district,13718054
+2025,3,thane district,7717442
+2025,3,jaipur district,7481570
+2025,3,mumbai suburban district,7098528
+2025,3,rangareddy district,6670690
+2025,3,ahmedabad district,6217256
+2025,3,medchal malkajgiri district,5818034
+2025,3,chennai district,5763507
+2025,3,north twenty four parganas district,5638525
+2025,4,bengaluru urban district,19670391
+2025,4,pune district,14000876
+2025,4,thane district,7891565
+2025,4,jaipur district,7652081
+2025,4,mumbai suburban district,7251015
+2025,4,rangareddy district,6815869
+2025,4,ahmedabad district,6371060
+2025,4,medchal malkajgiri district,5939316
+2025,4,chennai district,5883757
+2025,4,north twenty four parganas district,5784952
+2026,1,bengaluru urban district,20007804
+2026,1,pune district,14260176
+2026,1,thane district,8052974
+2026,1,jaipur district,7816580
+2026,1,mumbai suburban district,7392981
+2026,1,rangareddy district,6946775
+2026,1,ahmedabad district,6510110
+2026,1,medchal malkajgiri district,6048369
+2026,1,chennai district,5999453
+2026,1,north twenty four parganas district,5942599
+2026,2,bengaluru urban district,20543058
+2026,2,pune district,14753740
+2026,2,thane district,8346491
+2026,2,jaipur district,7999367
+2026,2,mumbai suburban district,7625449
+2026,2,rangareddy district,7229570
+2026,2,ahmedabad district,6724772
+2026,2,medchal malkajgiri district,6313836
+2026,2,chennai district,6215686
+2026,2,north twenty four parganas district,6080783
